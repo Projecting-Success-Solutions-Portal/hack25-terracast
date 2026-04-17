@@ -1,0 +1,125 @@
+{
+  "event": {
+    "name": "hack25",
+    "slug": "hack25",
+    "repo": "hack25",
+    "topics": [
+      "solution-centre",
+      "hack25",
+      "github",
+      "microsoft-azure",
+      "power-platform",
+      "python",
+      "hackathon",
+      "innovation",
+      "data",
+      "artificial-intelligence",
+      "collaboration",
+      "prototyping",
+      "challenge1",
+      "large-language-models",
+      "natural-language-processing",
+      "project-assurance",
+      "automation",
+      "evidence-management",
+      "assurance",
+      "llm"
+    ],
+    "technologies": [
+      "GitHub",
+      "Microsoft Azure",
+      "Power Platform",
+      "Python",
+      "Large Language Models",
+      "Natural Language Processing",
+      "HTML",
+      "JavaScript",
+      "D3.js",
+      "Microsoft Copilot",
+      "Microsoft Excel",
+      "Power Query",
+      "CSV",
+      "Data Analysis",
+      "Prompt Engineering",
+      "JSON",
+      "Power BI",
+      "ChatGPT",
+      "Word Documents",
+      "Ollama",
+      "DeepSeek-R1",
+      "LangChain",
+      "Streamlit",
+      "Tesseract OCR",
+      "Agentic AI",
+      "Email Automation",
+      "Data Visualisation",
+      "Data Analytics",
+      "Presentation",
+      "Video"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "Feature Trends for Schedule Forecasting",
+      "challenge_description": "This challenge explores how historical and live project data can be analysed to forecast schedule performance more accurately and enable earlier intervention when delivery risks emerge. Teams are invited to design a forecasting system that uses data trends and machine learning to predict likely delays, compare planned versus actual timelines, and highlight the project features most strongly associated with schedule slippage. Solutions are expected to assess data quality, provide clear recommendations to improve it, and present insights through an interactive management dashboard, with a modular approach that allows the model to learn and improve as new project data becomes available.",
+      "challenge_slug": "challenge4",
+      "team_name": "TerraCast",
+      "team_slug": "b",
+      "name": "hack25-terracast",
+      "child_repo_path": "submissions/hack25-challenge4-b",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack25-terracast.git",
+      "description": "TerraCast developed TerraCast, a machine\u2011learning based forecasting approach that combines data quality checks, classification, and regression models to predict schedule delay risk and likely lateness across energy projects, supported by dashboard\u2011ready outputs.",
+      "key_outcomes": "Expected to help project teams identify delay risk earlier, quantify likely lateness in days, and improve confidence in schedule forecasts through clearer data quality and feature\u2011trend insight.",
+      "important_files": [
+        {
+          "path": "TerraCast_Grounded Planners_User_Guide.docx",
+          "purpose": "Explains the end\u2011to\u2011end TerraCast approach, including data quality checks, classification of on\u2011time vs late projects, and regression\u2011based delay prediction."
+        },
+        {
+          "path": "PowerBI- raw data/in_progress_predictions.csv",
+          "purpose": "Prediction outputs used to visualise forecast lateness and risk status in dashboards."
+        },
+        {
+          "path": "Model - Raw Data/Completed_Energy_Projects_Lifecycle_Dataset.csv",
+          "purpose": "Historical dataset underpinning model training and feature\u2011trend analysis."
+        }
+      ],
+      "required_fields": {
+        "summary": "A machine\u2011learning forecasting approach that predicts schedule delay risk and estimated lateness using project feature trends.",
+        "problem": "Schedule risks are often identified too late, and poor data quality reduces trust in forecasts.",
+        "approach": "Apply data quality checks, logistic regression for delay classification, and linear regression to estimate days late, feeding results into visual dashboards.",
+        "deliverables": "Documented ML notebooks, prediction datasets for Power BI, and a user guide describing the forecasting and data quality framework."
+      },
+      "thumbnail_path": "Team 4B_ Grounded Planners Pitch PH25/Slide1.PNG",
+      "topics": [
+        "solution-centre",
+        "hack25",
+        "challenge4",
+        "python",
+        "scikit-learn",
+        "logistic-regression",
+        "linear-regression",
+        "power-bi",
+        "schedule-forecasting",
+        "machine-learning",
+        "predictive-analytics",
+        "data-quality",
+        "project-controls",
+        "delivery-performance"
+      ],
+      "technologies": [
+        "Python",
+        "Scikit-learn",
+        "Logistic Regression",
+        "Linear Regression",
+        "Power BI"
+      ],
+      "members": []
+    }
+  ]
+}
